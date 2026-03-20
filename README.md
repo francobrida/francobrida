@@ -1,6 +1,5 @@
-# From idea to system — Franco Bridarolli, Full Stack Developer
-
-I'm a **Full Stack Developer (PHP)** focused on building **functional, scalable web applications**. 🚀  
+👨‍💻 Franco Bridarolli
+Full Stack Developer (PHP) — Turning ideas into functional, scalable systems.
 
 I come from a background in **music production and creative direction**, which gives me a unique approach to development:  
 → I combine **technical problem-solving** with **creative thinking and user experience sensitivity**. 💡  

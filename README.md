@@ -1,51 +1,37 @@
 # 👨‍💻 Franco Bridarolli
-## Full Stack Developer (PHP) — Turning ideas into functional, scalable systems.
 
-I come from a background in **music production and creative direction**, which gives me a unique approach to development:  
-→ I combine **technical problem-solving** with **creative thinking and user experience sensitivity**. 💡  
+### Full Stack & Backend Engineer — Turning complex requirements into functional, scalable systems.
 
-I'm especially interested in turning **ideas into real products**, with clean architecture and attention to detail.
+I come from a solid background in music production and creative direction, which gives me a unique framework for development: I combine deep, structural logical problem-solving with high user-experience sensitivity and agile team orchestration. 💡
+
+I am focused on writing clean, maintainable, and observable code, maintaining engineering rigor through continuous integration, automated testing, and isolated container environments.
 
 ---
 
 ## 💻 Technologies & Tools
 
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### Backend & Automation Specialization
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+### Frontend & Modern Ecosystems
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### Databases & DevOps Infrastructure
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-## 🧠 What I'm focused on
+## 🧠 What I'm Focused On
 
-- Backend development with **Laravel & MVC architecture**
-- Building and consuming **REST APIs**
-- Database design and optimization
-- Writing clean, maintainable code
-
----
-
-## 🌱 Currently Learning
-
-- Advanced **Laravel patterns & best practices**
-- **System design fundamentals**
-- Improving frontend integration & UX
+* **Robust Backend Architectures:** Designing decoupled services, building resilient RESTful APIs, and implementing strict OOP design patterns.
+* **Data Integrity & Relational Databases:** Schema modeling, indexing, and optimizing complex queries natively in **PostgreSQL** and MySQL.
+* **AI-First Software Craftsmanship:** Seamlessly integrating AI coding agents and LLM orchestration into my daily development workflow to accelerate logical auditing, complex refactoring, and documentation standards.
+* **Test-Driven Reliability:** Writing clear unit and integration test suites to maintain high coverage and guarantee structural stability.
 
 ---
 
-## 🎯 About me
+## 🌱 Currently Mastering & Expanding
 
-- 🎧 Music producer & live performer  
-- 🧩 Problem solver with a systems-thinking mindset  
-- 🌍 Based in Barcelona  
-
----
-
-## 📫 Contact
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francobridarolli/)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:francobrida@gmail.com)
+* **Asynchronous Python Workloads:** Deepening backend pipeline automation, multi-threaded tasks, and concurrency paradigms.
+* **Advanced Frontend Ecosystems:** Refining complex state management and building modular, pixel-perfect interfaces with React, TypeScript, and Vue core concepts.
+* **System Design & Scale:** Improving architectural patterns for distributed microservices, application performance optimization, and container orchestration.
